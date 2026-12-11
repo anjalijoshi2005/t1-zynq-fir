@@ -8,7 +8,14 @@
   * Coefficients $h[k]$: 16-bit signed Q1.15 fixed-point (`int16_t`, range $[-1.0, 1 - 2^{-15}]$).
   * Products & Accumulator: Signed arithmetic with 36-bit intermediate headroom (exceeding 32-bit requirement so worst-case 16-tap sums cannot wrap before saturation).
 * **Exact Mathematical Operation:**
-  $$y[n] = \text{saturate}_{16}\left( \left( \sum_{k=0}^{15} h[k] \cdot x[n-k] + \text{0x4000} \right) \gg 15 \right)$$
+
+$$
+y[n] = \operatorname{saturate}_{16}\left(
+\left(
+\sum_{k=0}^{15} h[k] \cdot x[n-k] + \text{0x4000}
+\right) \gg 15
+\right)
+$$
   * `0x4000` ($= 16384 = 2^{14}$) adds half-LSB rounding prior to the arithmetic right shift (`>> 15`).
   * `saturate16(v)` clamps $v > 32767$ to `32767` (`0x7FFF`) and $v < -32768$ to `-32768` (`0x8000`).
 
