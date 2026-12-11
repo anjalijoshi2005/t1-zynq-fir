@@ -1,1 +1,1 @@
-# wss-t1-zynq-fir-
+# t1-zynq-fir
