@@ -10,9 +10,9 @@
 * **Exact Mathematical Operation:**
 
 $$
-y[n] = \operatorname{saturate}_{16}\left(
+y[n] = \mathrm{saturate}_{16}\left(
 \left(
-\sum_{k=0}^{15} h[k] \cdot x[n-k] + \text{0x4000}
+\sum_{k=0}^{15} h[k] \cdot x[n-k] + 0x4000
 \right) \gg 15
 \right)
 $$
