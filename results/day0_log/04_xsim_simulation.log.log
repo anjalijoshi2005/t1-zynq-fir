@@ -1,0 +1,9 @@
+Time resolution is 1 ps
+XilinxAXIVIP: Found at Path: tb_day0_axi_vip.dut.design_1_i.axi_vip_0.inst
+=== WSS T-1 Day-0 Check (Vivado + AXI VIP Simulation) ===
+Read Address : 0x40000000
+Read Data    : 0x12345678 (Expected: 0x12345678)
+AXI Response : XIL_AXI_RESP_OKAY
+STATUS: DAY-0 AXI VIP CHECK PASSED!
+Executing Axi4 End Of Simulation checks
+$finish called at time : 465 ns : File "D:/SSA_T1_project/Day_0/T1_Project_Day0/T1_Project_Day0.srcs/sim_1/new/tb_day0_axi_vip.sv" Line 57
