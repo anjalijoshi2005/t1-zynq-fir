@@ -35,3 +35,10 @@ $$
 | `0x800`–`0xBFC` | `OUT_BUF[0..255]` | R | `0x00000000` | Word-aligned (`0x800 + 4*n`). Returns computed output `y[n]` in `[15:0]` sign-extended to 32 bits. |
 
 ---
+> **Note on `CYCLE_CNT` (`0x050`):** Resets to `0` when `CTRL.start` or `CTRL.soft_reset` is asserted, increments every PL clock cycle while `STATUS.busy == 1`, and holds its final value once `STATUS.done == 1`.
+
+---
+
+## 3. Week 1 Interface Freeze Sign-Off
+* **Member A (Hardware — RTL, Vivado, Timing & Integration):** Kashyapi Mahajan — Signed off on `2026-12-12`
+* **Member B (Software — Golden Model, C Reference, Bare-Metal Driver & Vectors):** Anjali Joshi — Signed off on `2026-12-12`
