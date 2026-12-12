@@ -3,7 +3,7 @@
 Hardware–software co-design of a 16-tap Q1.15 fixed-point Finite Impulse Response (FIR) filter accelerator on the **Zynq-7000 (`xc7z020clg400-1`)** SoC, integrating a custom AXI4-Lite slave IP (`fir_accel_ip`) with a bare-metal ARM Cortex-A9 driver.
 
 ## Team Members
-* **Member A (Hardware — RTL Design, Vivado Integration, Timing & Utilization):** Kashyapi Swapan Mahajan
+* **Member A (Hardware — RTL Design, Vivado Integration, Timing & Utilization):** Kashyapi Mahajan
 * **Member B (Software — Golden Model, Bare-Metal Driver & Host Verification):** Anjali Joshi
 
 ## Repository Structure
