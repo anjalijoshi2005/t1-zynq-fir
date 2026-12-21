@@ -24,4 +24,10 @@ AI assistance (Gemini) was used during Week 1 and Week 2 as a learning and proto
 All code, simulations, and verification logs were personally executed, tested, and verified in Vivado (`xsim`) and VS Code (`gcc`/Python) with zero mismatches across all directed and random test vectors.
 
 ### Member A 
-- *[To be added by Member A]*
+During Weeks 1 and 2, Gemini was used for learning, debugging, and prototyping support across the following tasks:
+
+- **Debugging & Learning:** Troubleshooting Vivado setup, module hierarchy, and Block Design integration (assigning top modules, setting `FCLK_CLK0` to 100 MHz, connecting the AXI SmartConnect, and verifying the `0x4000_0000` address range).
+- **Initial RTL Drafts:** Generating initial drafts for `fir_core.v` and the AXI4-Lite slave wrapper `fir_accel.v` (including register-map decoding for `CTRL`, `STATUS`, `N_SAMPLES`, `COEF`, `IN_BUF`, and `OUT_BUF`).
+- **Diagram Generation:** Generating `FIR_sketch.png` for project documentation.
+
+All RTL implementation, simulations, synthesis/implementation runs, 100 MHz timing checks, and the `.xsa` export were carried out and verified independently in Vivado.
