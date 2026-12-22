@@ -1,4 +1,4 @@
-# Hardware (PL) — `t1-zynq-fir`
+# Hardware
 
 - **Target Platform:** Zynq-7000 SoC (AMD Vivado)  
 - **Operating Clock:** `100 MHz` (`FCLK_CLK0`)
