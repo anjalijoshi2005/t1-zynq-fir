@@ -1,6 +1,5 @@
-# Hardware
+# Hardware (PL) — `t1-zynq-fir`
 
-**Owner:** Member A — Kashyapi Mahajan  
 **Target Platform:** Zynq-7000 SoC (AMD Vivado)  
 **Operating Clock:** `100 MHz` (`FCLK_CLK0`)
 
@@ -21,21 +20,21 @@ This folder contains the Programmable Logic (PL) RTL sources, testbench, and har
 
 ---
 
+## Vivado Block Design Hierarchy
+
+- **Top Module:** `fir_system_wrapper` (`fir_system_wrapper.v`)
+  - `fir_system_i : fir_system` (`fir_system.bd`)
+    - `processing_system7_0` — Zynq PS7 configured with `FCLK_CLK0 = 100 MHz` and `M_AXI_GP0`
+    - `axi_smc` — AXI SmartConnect bridging PS7 `M_AXI_GP0` to `fir_accel_0/s_axi`
+    - `fir_accel_0` — Module reference to `fir_accel.v` (instantiating `u_core_fir : core_fir`)
+    - `rst_ps7_0_50M` — Processor System Reset *(retains default name, clocked at `100 MHz`)*
+
+---
+
 ## Memory Map & Register Interface
 
 - **Master Base Address:** `0x4000_0000`
 - **Address Range:** `4K` (`0x4000_0000 – 0x4000_0FFF`, 12-bit offset)
-
-| Register / Buffer | Offset | Access / Notes |
-| :--- | :--- | :--- |
-| `CTRL` | `0x00` | Write `1` to bit `0` to start execution |
-| `STATUS` | `0x04` | Bit `0` = `busy`, bit `1` = `done` |
-| `N_SAMPLES` | `0x08` | Number of samples (`1` to `256`) |
-| `COEF[0..15]` | `0x10 – 0x4C` | 16 FIR filter tap coefficients (32-bit word-aligned) |
-| `IN_BUF[0..255]` | `0x400 – 0x7FC` | Input sample buffer |
-| `OUT_BUF[0..255]` | `0x800 – 0xBFC` | Output sample buffer |
-
----
 
 ## Post-Implementation Timing Summary (100 MHz)
 
