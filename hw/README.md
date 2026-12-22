@@ -56,11 +56,3 @@ All user-specified timing constraints are met:
 4. Create the HDL wrapper for `fir_system.bd` (**Let Vivado manage wrapper and auto-update**) and ensure **`fir_system_wrapper`** is **Set as Top**.
 5. Click **Generate Bitstream** and verify timing closure via **Report Timing Summary**.
 6. Export the hardware for Vitis via **File → Export → Export Hardware...** with **Include bitstream** checked.
-
----
-
-## Handoff Notes for Member B (Software / Vitis)
-
-- Import the exported **`.xsa`** file into Vitis to build the bare-metal Cortex-A9 platform.
-- Confirm that the generated `xparameters.h` maps `fir_accel_0` to base address **`0x4000_0000`**.
-- Use the register offsets in the table above to drive `COEF`, `N_SAMPLES`, `IN_BUF`, `CTRL`, poll `STATUS`, and read `OUT_BUF`.
