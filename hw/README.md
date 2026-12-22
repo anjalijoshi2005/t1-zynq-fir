@@ -2,6 +2,8 @@
 
 **Target Platform:** Zynq-7000 SoC (AMD Vivado)  
 **Operating Clock:** `100 MHz` (`FCLK_CLK0`)
+**Master Base Address:** `0x4000_0000`
+**Address Range:** `4K` (`0x4000_0000 – 0x4000_0FFF`, 12-bit offset)
 
 This folder contains the Programmable Logic (PL) RTL sources, testbench, and hardware export artifacts for the 16-tap signed pipelined FIR filter accelerator (`fir_accel_0`).
 
@@ -16,8 +18,6 @@ This folder contains the Programmable Logic (PL) RTL sources, testbench, and har
 | `tb_core_fir.v` | Simulation testbench for verifying `core_fir.v` |
 | `*.xsa` | Exported hardware platform archive (**with bitstream included**) for Vitis software integration |
 
-*(Optional: Block Design reproduction Tcl script generated via `File → Project → Write Tcl...`)*
-
 ---
 
 ## Vivado Block Design Hierarchy
@@ -30,11 +30,6 @@ This folder contains the Programmable Logic (PL) RTL sources, testbench, and har
     - `rst_ps7_0_50M` — Processor System Reset *(retains default name, clocked at `100 MHz`)*
 
 ---
-
-## Memory Map & Register Interface
-
-- **Master Base Address:** `0x4000_0000`
-- **Address Range:** `4K` (`0x4000_0000 – 0x4000_0FFF`, 12-bit offset)
 
 ## Post-Implementation Timing Summary (100 MHz)
 
