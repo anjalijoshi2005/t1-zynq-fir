@@ -1,4 +1,4 @@
-# Hardware (PL) — `t1-zynq-fir`
+# Hardware
 
 **Owner:** Member A — Kashyapi Mahajan  
 **Target Platform:** Zynq-7000 SoC (AMD Vivado)  
@@ -18,17 +18,6 @@ This folder contains the Programmable Logic (PL) RTL sources, testbench, and har
 | `*.xsa` | Exported hardware platform archive (**with bitstream included**) for Vitis software integration |
 
 *(Optional: Block Design reproduction Tcl script generated via `File → Project → Write Tcl...`)*
-
----
-
-## Vivado Block Design Hierarchy
-
-- **Top Module:** `fir_system_wrapper` (`fir_system_wrapper.v`)
-  - `fir_system_i : fir_system` (`fir_system.bd`)
-    - `processing_system7_0` — Zynq PS7 configured with `FCLK_CLK0 = 100 MHz` and `M_AXI_GP0`
-    - `axi_smc` — AXI SmartConnect bridging PS7 `M_AXI_GP0` to `fir_accel_0/s_axi`
-    - `fir_accel_0` — Module reference to `fir_accel.v` (instantiating `u_core_fir : core_fir`)
-    - `rst_ps7_0_50M` — Processor System Reset *(retains default name, clocked at `100 MHz`)*
 
 ---
 
