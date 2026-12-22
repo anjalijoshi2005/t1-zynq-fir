@@ -1,9 +1,9 @@
 # Hardware (PL) — `t1-zynq-fir`
 
-**Target Platform:** Zynq-7000 SoC (AMD Vivado)  
-**Operating Clock:** `100 MHz` (`FCLK_CLK0`)
-**Master Base Address:** `0x4000_0000`
-**Address Range:** `4K` (`0x4000_0000 – 0x4000_0FFF`, 12-bit offset)
+- **Target Platform:** Zynq-7000 SoC (AMD Vivado)  
+- **Operating Clock:** `100 MHz` (`FCLK_CLK0`)
+- **Master Base Address:** `0x4000_0000`
+- **Address Range:** `4K` (`0x4000_0000 – 0x4000_0FFF`, 12-bit offset)
 
 This folder contains the Programmable Logic (PL) RTL sources, testbench, and hardware export artifacts for the 16-tap signed pipelined FIR filter accelerator (`fir_accel_0`).
 
