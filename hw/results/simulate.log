@@ -1,0 +1,14 @@
+Time resolution is 1 ps
+========================================================
+  Self-Checking AXI4-Lite + core_fir Testbench
+========================================================
+[PASS] 01_zeros : 256/256 samples bit-exact (0 mismatches)
+[PASS] 02_impulse : 256/256 samples bit-exact (0 mismatches)
+[PASS] 03_max_sat : 256/256 samples bit-exact (0 mismatches)
+[PASS] 04_alt_minmax : 256/256 samples bit-exact (0 mismatches)
+[PASS] 05_random_0 : 256/256 samples bit-exact (0 mismatches)
+[PASS] 06_worst_case_neg32768 : 256/256 samples bit-exact (0 mismatches)
+========================================================
+OVERALL RESULT: PASS (6/6 vector sets, 0 mismatches)
+========================================================
+$finish called at time : 143185 ns : File "D:/SSA_T1_project/Week_2/tb_fir_accel.v" Line 278
