@@ -41,6 +41,10 @@ All user-specified timing constraints are met:
 | **Hold (WHS / THS)** | `0.054 ns` | `0.000 ns` | `0` | `5557` |
 | **Pulse Width (WPWS / TPWS)** | `3.750 ns` | `0.000 ns` | `0` | `1250` |
 
+All user-specified timing constraints are met on **`xc7z020clg400-1`** (speed grade `-1`). Full Vivado reports are committed in [`hw/reports/`](reports/):
+- Timing Summary: [`hw/reports/fir_system_wrapper_timing_summary_routed.rpt`](reports/fir_system_wrapper_timing_summary_routed.rpt)
+- Utilization: [`hw/reports/fir_system_wrapper_utilization_placed.rpt`](reports/fir_system_wrapper_utilization_placed.rpt)
+
 ---
 
 ## How to Rebuild in Vivado
