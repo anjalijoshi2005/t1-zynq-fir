@@ -1,6 +1,6 @@
 # Hardware
 
-- **Target Platform:** Zynq-7000 SoC (AMD Vivado)  
+- **Target Platform:** Zynq-7000 SoC (`xc7z020clg400-1`, AMD Vivado v2026.1)  
 - **Operating Clock:** `100 MHz` (`FCLK_CLK0`)
 - **Master Base Address:** `0x4000_0000`
 - **Address Range:** `4K` (`0x4000_0000 – 0x4000_0FFF`, 12-bit offset)
