@@ -1,0 +1,24 @@
+Command: cmd.exe /C set CC= && set CXX= && empyro.bat build_app -s e:\project_file\vitis_ws\fir_app\src -b e:\project_file\vitis_ws\fir_app\build
+[INFO]: Starting Application build process
+[INFO]: Building Application
+[1/5] ==========Application Build Information ==========
+
+Compiler Flags:  -DSDT -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard  -MMD -MP -specs=E:/project_file
+/vitis_ws/fir_platform/export/fir_platform/sw/standalone_ps7_cortexa9_0/Xilinx.spec -IE:/project_fil
+e/vitis_ws/fir_platform/export/fir_platform/sw/standalone_ps7_cortexa9_0/include -Wall -Wextra      
+-O0  -g3     -U__clang__  
+
+Linker Flags:       -Wl,-T -Wl,"E:/project_file/vitis_ws/fir_app/src/lscript.ld" -L"E:/project_file/
+vitis_ws/fir_app/src/" -L"E:/project_file/vitis_ws/fir_platform/export/fir_platform/sw/standalone_ps
+7_cortexa9_0/lib/" -L"/" -Wl,--start-group,-lxilstandalone,-lxiltimer,-lxil,-lgcc,-lc -Wl,--end-grou
+p
+
+===========================================
+[2/5] Building C object CMakeFiles/fir_app.elf.dir/fir_driver.c.obj
+[3/5] Building C object CMakeFiles/fir_app.elf.dir/fir_ref.c.obj
+[4/5] Building C object CMakeFiles/fir_app.elf.dir/main.c.obj
+[5/5] Linking C executable fir_app.elf
+   text	   data	    bss	    dec	    hex	filename
+
+  26188	   1424	  22984	  50596	   c5a4	fir_app.elf
+
